@@ -1,0 +1,19 @@
+.placeholder-page {
+  padding: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.placeholder-page__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.placeholder-page__desc {
+  color: var(--text-muted);
+  max-width: 36rem;
+}
